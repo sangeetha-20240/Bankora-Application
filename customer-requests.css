@@ -1,0 +1,122 @@
+@charset "UTF-8";
+
+/* Bankora Customer Requests Page */
+
+body {
+    background-color: #f4f6f9;
+    font-family: Arial, sans-serif;
+    color: #263238;
+    margin: 0;
+}
+
+/* Navigation */
+.navbar {
+    background-color: #173b57;
+}
+
+.navbar-brand,
+.navbar .nav-link {
+    color: #ffffff;
+}
+
+.navbar-brand:hover,
+.navbar .nav-link:hover,
+.navbar .nav-link.active {
+    color: #cbddeb;
+}
+
+.navbar-toggler {
+    border: 1px solid #ffffff;
+}
+
+/* Page heading */
+.page-title {
+    color: #173b57;
+    font-weight: 700;
+}
+
+/* Cards */
+.card {
+    border: none;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.07);
+}
+
+.card-body {
+    padding: 24px;
+}
+
+/* Form */
+.form-label {
+    font-weight: 600;
+    color: #263238;
+}
+
+.form-control,
+.form-select {
+    border-radius: 7px;
+    border: 1px solid #ced4da;
+}
+
+.form-control:focus,
+.form-select:focus {
+    border-color: #537d9b;
+    box-shadow: 0 0 0 0.2rem rgba(23, 59, 87, 0.12);
+}
+
+/* Buttons */
+.btn-bankora {
+    background-color: #173b57;
+    color: #ffffff;
+    border: none;
+    border-radius: 7px;
+    padding: 10px 18px;
+}
+
+.btn-bankora:hover {
+    background-color: #245879;
+    color: #ffffff;
+}
+
+/* Request history */
+.table {
+    margin-bottom: 0;
+}
+
+.table thead th {
+    background-color: #eaf0f5;
+    color: #173b57;
+    white-space: nowrap;
+}
+
+.table td {
+    vertical-align: middle;
+}
+
+.status {
+    font-weight: 600;
+}
+
+/* Footer */
+footer {
+    background-color: #173b57;
+    color: #ffffff;
+    text-align: center;
+    padding: 14px;
+    margin-top: 35px;
+}
+
+/* Mobile responsiveness */
+@media (max-width: 768px) {
+    .card-body {
+        padding: 16px;
+    }
+
+    .page-title {
+        font-size: 24px;
+    }
+
+    .btn-bankora {
+        width: 100%;
+    }
+}

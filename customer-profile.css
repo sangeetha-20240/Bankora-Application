@@ -1,0 +1,194 @@
+@charset "UTF-8";
+
+/* PROFILE PAGE */
+
+.profile-welcome {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    background: #fff;
+    border: 1px solid #e7ebf1;
+    border-radius: 12px;
+    padding: 25px;
+    margin-bottom: 25px;
+    box-shadow: 0 4px 15px rgba(29, 49, 77, 0.035);
+}
+
+.profile-large {
+    width: 75px;
+    height: 75px;
+    flex-shrink: 0;
+    font-size: 30px;
+}
+
+.profile-welcome h3 {
+    font-size: 22px;
+    font-weight: 700;
+    color: #203652;
+    margin-bottom: 5px;
+}
+
+.profile-welcome p {
+    color: #78869a;
+    font-size: 13px;
+    margin-bottom: 10px;
+}
+
+.profile-role {
+    display: inline-block;
+    padding: 5px 10px;
+    background: #eaf1fb;
+    color: #28558a;
+    border-radius: 5px;
+    font-size: 11px;
+    font-weight: 700;
+}
+
+/* PROFILE SECTIONS */
+
+.profile-section {
+    background: #fff;
+    border: 1px solid #e7ebf1;
+    border-radius: 12px;
+    padding: 26px;
+    margin-bottom: 22px;
+    box-shadow: 0 4px 15px rgba(29, 49, 77, 0.035);
+}
+
+.profile-section-title {
+    display: flex;
+    align-items: flex-start;
+    gap: 13px;
+    padding-bottom: 20px;
+    margin-bottom: 22px;
+    border-bottom: 1px solid #edf0f5;
+}
+
+.profile-section-title > i {
+    font-size: 23px;
+    color: #28558a;
+    background: #eaf1fb;
+    padding: 10px;
+    border-radius: 8px;
+}
+
+.profile-section-title h5 {
+    color: #203652;
+    font-size: 17px;
+    font-weight: 700;
+    margin: 0 0 5px;
+}
+
+.profile-section-title p {
+    color: #8b97a8;
+    font-size: 12px;
+    margin: 0;
+}
+
+/* FORM CONTROLS */
+
+.profile-section .form-label {
+    color: #39485d;
+    font-size: 13px;
+    font-weight: 600;
+    margin-bottom: 8px;
+}
+
+.profile-section .form-control,
+.profile-section .form-select {
+    min-height: 45px;
+    border: 1px solid #dce3ec;
+    border-radius: 7px;
+    padding: 10px 12px;
+    font-size: 13px;
+    color: #263247;
+    background-color: #fff;
+}
+
+.profile-section textarea.form-control {
+    min-height: 100px;
+    resize: vertical;
+}
+
+.profile-section .form-control:focus,
+.profile-section .form-select:focus {
+    border-color: #477cb8;
+    box-shadow: 0 0 0 3px rgba(40, 85, 138, 0.10);
+}
+
+.profile-section .form-control[readonly] {
+    background: #f5f7fa;
+    color: #66758a;
+}
+
+.field-note {
+    display: block;
+    color: #8b97a8;
+    font-size: 11px;
+    margin-top: 6px;
+}
+
+/* ACTION BUTTONS */
+
+.profile-actions {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    gap: 10px;
+    flex-wrap: wrap;
+    margin: 25px 0;
+}
+
+.profile-actions .btn {
+    min-height: 42px;
+    padding: 10px 17px;
+    font-size: 13px;
+    font-weight: 600;
+    border-radius: 7px;
+}
+
+.profile-actions .btn-primary {
+    background: #173b67;
+    border-color: #173b67;
+}
+
+.profile-actions .btn-primary:hover {
+    background: #28558a;
+    border-color: #28558a;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 575px) {
+    .profile-welcome {
+        padding: 18px;
+        gap: 14px;
+    }
+
+    .profile-large {
+        width: 55px;
+        height: 55px;
+        font-size: 22px;
+    }
+
+    .profile-welcome h3 {
+        font-size: 18px;
+        overflow-wrap: anywhere;
+    }
+
+    .profile-section {
+        padding: 18px 15px;
+    }
+
+    .profile-section-title h5 {
+        font-size: 15px;
+    }
+
+    .profile-actions {
+        justify-content: stretch;
+    }
+
+    .profile-actions .btn {
+        flex: 1 1 auto;
+    }
+}

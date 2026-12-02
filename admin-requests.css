@@ -1,0 +1,120 @@
+@charset "UTF-8";
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background: #f3f6fb;
+    color: #24344d;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.bankora-navbar {
+    background: #193b63;
+    padding: 15px 0;
+}
+
+.navbar-brand {
+    font-size: 22px;
+    letter-spacing: 1px;
+}
+
+.page-container {
+    padding: 30px;
+}
+
+.page-container h2 {
+    font-weight: 700;
+    margin-bottom: 8px;
+}
+
+.requests-card {
+    background: #ffffff;
+    padding: 22px;
+    border: 1px solid #e1e8f0;
+    border-radius: 12px;
+    box-shadow: 0 4px 18px rgba(30, 50, 80, 0.05);
+}
+
+.table {
+    margin-bottom: 0;
+}
+
+.table thead th {
+    background: #edf2f8;
+    color: #40536d;
+    font-size: 13px;
+    white-space: nowrap;
+    padding: 14px;
+}
+
+.table tbody td {
+    padding: 14px;
+    font-size: 13px;
+    vertical-align: top;
+}
+
+.details-cell,
+.remark-cell {
+    min-width: 180px;
+    max-width: 260px;
+    overflow-wrap: anywhere;
+    white-space: pre-wrap;
+}
+
+.status-badge {
+    display: inline-block;
+    background: #e8efff;
+    color: #244a85;
+    padding: 6px 10px;
+    border-radius: 6px;
+    font-size: 12px;
+    font-weight: 700;
+}
+
+.response-form {
+    min-width: 200px;
+}
+
+.form-label {
+    font-weight: 600;
+    font-size: 12px;
+}
+
+.form-select,
+.form-control {
+    font-size: 13px;
+    border-radius: 7px;
+}
+
+.btn-primary {
+    background: #244a85;
+    border-color: #244a85;
+}
+
+.btn-primary:hover {
+    background: #193762;
+    border-color: #193762;
+}
+
+.empty-state {
+    text-align: center;
+    padding: 45px 15px;
+    color: #718096;
+}
+
+.empty-state h4 {
+    color: #24344d;
+    font-weight: 700;
+}
+
+@media (max-width: 768px) {
+    .page-container {
+        padding: 20px 12px;
+    }
+
+    .requests-card {
+        padding: 12px;
+    }
+}

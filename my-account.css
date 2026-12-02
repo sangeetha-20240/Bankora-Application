@@ -1,0 +1,530 @@
+@charset "UTF-8";
+/* =========================================
+   BANKORA - MY ACCOUNT PAGE
+   Customer Dashboard Theme
+   ========================================= */
+
+* {
+    box-sizing: border-box;
+}
+
+html,
+body {
+    margin: 0;
+    padding: 0;
+    min-height: 100%;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: #f3f6fa;
+    color: #263b4d;
+}
+
+a {
+    text-decoration: none;
+}
+
+/* Main Layout */
+
+.bankora-layout {
+    display: flex;
+    min-height: 100vh;
+}
+
+/* Sidebar */
+
+.sidebar {
+    width: 260px;
+    min-width: 260px;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    background: #193d66;
+    color: #ffffff;
+    padding-bottom: 20px;
+}
+
+.brand {
+    height: 95px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 27px;
+    font-weight: 800;
+    letter-spacing: 1px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.15);
+}
+
+.menu-heading {
+    padding: 25px 20px 15px;
+    color: #b7cee8;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+.navigation {
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+    padding: 0 14px;
+}
+
+.navigation a,
+.logout-link {
+    display: flex;
+    align-items: center;
+    gap: 13px;
+    padding: 15px 14px;
+    border-radius: 8px;
+    color: #ffffff;
+    font-size: 15px;
+    transition: background 0.2s ease;
+}
+
+.navigation a:hover,
+.logout-link:hover {
+    background: #28517f;
+    color: #ffffff;
+}
+
+.navigation a.active {
+    background: #2b5685;
+    border-left: 4px solid #54d6c2;
+    padding-left: 10px;
+    font-weight: bold;
+}
+
+.menu-icon {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 24px;
+    min-width: 24px;
+    font-size: 20px;
+}
+
+.logout-link {
+    margin: auto 14px 0;
+    border-top: 1px solid rgba(255, 255, 255, 0.15);
+    border-radius: 0;
+    padding-top: 22px;
+}
+
+/* Main Content */
+
+.main-content {
+    flex: 1;
+    min-width: 0;
+    padding: 0 35px;
+    background: #f3f6fa;
+}
+
+/* Top Bar */
+
+.topbar {
+    min-height: 100px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    margin-bottom: 35px;
+    border-bottom: 1px solid #dfe6ee;
+}
+
+.welcome-title {
+    font-size: 19px;
+    font-weight: bold;
+    color: #263b4d;
+}
+
+.welcome-subtitle {
+    margin-top: 6px;
+    font-size: 14px;
+    color: #71869b;
+}
+
+.user-info {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.user-avatar {
+    width: 45px;
+    height: 45px;
+    min-width: 45px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    background: #dceafa;
+    color: #193d66;
+    font-size: 21px;
+    font-weight: bold;
+}
+
+.user-info strong,
+.user-info small {
+    display: block;
+}
+
+.user-info strong {
+    font-size: 15px;
+}
+
+.user-info small {
+    margin-top: 5px;
+    color: #71869b;
+}
+
+/* Page Heading */
+
+.page-heading {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 20px;
+    margin-bottom: 30px;
+}
+
+.page-heading h1 {
+    margin: 0 0 12px;
+    color: #263b4d;
+    font-size: 36px;
+    font-weight: 700;
+}
+
+.page-heading p {
+    margin: 0;
+    color: #71869b;
+    font-size: 16px;
+    line-height: 1.6;
+}
+
+.back-button {
+    display: inline-block;
+    padding: 13px 18px;
+    border: 1px solid #d7e0e9;
+    border-radius: 8px;
+    background: #ffffff;
+    color: #263b4d;
+    font-size: 14px;
+    white-space: nowrap;
+}
+
+.back-button:hover {
+    background: #e8eff7;
+    color: #193d66;
+}
+
+/* Balance Card */
+
+.balance-card {
+    margin-bottom: 28px;
+    padding: 35px;
+    border-radius: 14px;
+    background: #243746;
+    color: #ffffff;
+    box-shadow: 0 5px 16px rgba(28, 48, 66, 0.08);
+}
+
+.balance-label {
+    margin-bottom: 20px;
+    font-size: 20px;
+}
+
+.balance-amount {
+    margin-bottom: 17px;
+    font-size: 46px;
+    font-weight: bold;
+    overflow-wrap: anywhere;
+}
+
+.balance-note {
+    color: #d4e0e9;
+    font-size: 15px;
+}
+
+/* White Content Cards */
+
+.content-card {
+    margin-bottom: 28px;
+    padding: 30px;
+    border: 1px solid #e0e7ef;
+    border-radius: 14px;
+    background: #ffffff;
+    box-shadow: 0 4px 15px rgba(28, 48, 66, 0.04);
+}
+
+.card-heading {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+    margin-bottom: 22px;
+}
+
+.card-heading h2 {
+    margin: 0 0 9px;
+    color: #263b4d;
+    font-size: 26px;
+    font-weight: 700;
+}
+
+.card-heading p {
+    margin: 0;
+    color: #71869b;
+    font-size: 15px;
+    line-height: 1.5;
+}
+
+.bank-icon {
+    color: #315b80;
+    font-size: 30px;
+}
+
+/* Account Details Grid */
+
+.details-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    column-gap: 35px;
+}
+
+.detail-item {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    min-width: 0;
+    padding: 22px 0;
+    border-bottom: 1px solid #e6ecf2;
+}
+
+.detail-label {
+    color: #71869b;
+    font-size: 14px;
+}
+
+.detail-value {
+    color: #263b4d;
+    font-size: 17px;
+    font-weight: 600;
+    overflow-wrap: anywhere;
+}
+
+.status-badge {
+    display: inline-block;
+    align-self: flex-start;
+    padding: 7px 13px;
+    border-radius: 20px;
+    background: #e0f4e8;
+    color: #187744;
+    font-size: 13px;
+}
+
+/* Quick Actions */
+
+.quick-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.action-link {
+    display: flex;
+    align-items: center;
+    gap: 13px;
+    min-width: 185px;
+    padding: 17px;
+    border: 1px solid #dfe6ee;
+    border-radius: 9px;
+    background: #ffffff;
+    color: #263b4d;
+    transition: background 0.2s ease;
+}
+
+.action-link:hover {
+    background: #edf3f9;
+    border-color: #b9cadb;
+    color: #193d66;
+}
+
+.action-symbol {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 35px;
+    height: 35px;
+    min-width: 35px;
+    border-radius: 8px;
+    background: #e5eef8;
+    color: #193d66;
+    font-size: 23px;
+    font-weight: bold;
+}
+
+/* No Account */
+
+.empty-account {
+    padding: 50px 20px;
+    text-align: center;
+}
+
+.empty-icon {
+    margin-bottom: 15px;
+    font-size: 45px;
+    color: #315b80;
+}
+
+.empty-account h2 {
+    margin-bottom: 12px;
+    color: #263b4d;
+}
+
+.empty-account p {
+    margin-bottom: 24px;
+    color: #71869b;
+}
+
+.primary-button {
+    display: inline-block;
+    padding: 13px 20px;
+    border-radius: 8px;
+    background: #193d66;
+    color: #ffffff;
+}
+
+.primary-button:hover {
+    background: #28517f;
+    color: #ffffff;
+}
+
+/* Footer */
+
+.footer {
+    padding: 22px 10px;
+    text-align: center;
+    color: #71869b;
+    font-size: 14px;
+}
+
+/* Responsive Design */
+
+@media (max-width: 1000px) {
+    .sidebar {
+        width: 225px;
+        min-width: 225px;
+    }
+
+    .main-content {
+        padding: 0 22px;
+    }
+
+    .navigation a,
+    .logout-link {
+        gap: 9px;
+        font-size: 13px;
+    }
+}
+
+@media (max-width: 720px) {
+    .bankora-layout {
+        flex-direction: column;
+    }
+
+    .sidebar {
+        width: 100%;
+        min-width: 0;
+        min-height: auto;
+    }
+
+    .brand {
+        height: 75px;
+    }
+
+    .menu-heading {
+        padding: 15px 18px 10px;
+    }
+
+    .navigation {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 6px;
+        padding: 0 10px;
+    }
+
+    .navigation a {
+        gap: 8px;
+        padding: 12px 8px;
+        font-size: 13px;
+    }
+
+    .navigation a.active {
+        padding-left: 4px;
+    }
+
+    .logout-link {
+        margin: 12px 10px 0;
+        padding: 14px 8px;
+    }
+
+    .main-content {
+        padding: 0 15px;
+    }
+
+    .topbar {
+        min-height: 85px;
+        margin-bottom: 25px;
+    }
+
+    .page-heading h1 {
+        font-size: 30px;
+    }
+
+    .balance-card {
+        padding: 25px 22px;
+    }
+
+    .balance-amount {
+        font-size: 32px;
+    }
+
+    .content-card {
+        padding: 22px 18px;
+    }
+
+    .card-heading h2 {
+        font-size: 22px;
+    }
+
+    .details-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .quick-actions {
+        flex-direction: column;
+    }
+
+    .action-link {
+        width: 100%;
+        min-width: 0;
+    }
+}
+
+@media (max-width: 380px) {
+    .user-info strong {
+        max-width: 120px;
+        overflow-wrap: anywhere;
+    }
+
+    .page-heading h1 {
+        font-size: 27px;
+    }
+
+    .back-button {
+        white-space: normal;
+    }
+}
